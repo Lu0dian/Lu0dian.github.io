@@ -1,138 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<title>The Personal Website of Dian Luo</title>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Style the header */
-header {
-  background-color: #666;
-  padding: 30px;
-  text-align: lef;
-  font-size: 35px;
-  color: white;
-}
-
-/* Create two columns/boxes that floats next to each other */
-nav {
-  float: left;
-  width: 30%;
-  height: auto; /* only for demonstration, should be removed */
-  background: #ccc;
-  padding: 20px;
-}
-
-/* Style the list inside the menu */
-nav ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-article {
-  float: left;
-  padding: 20px;
-  width: 70%;
-  background-color: #f1f1f1;
-  height: auto;/* only for demonstration, should be removed */
-}
-
-/* Clear floats after the columns */
-section::after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-/* Style the footer */
-footer {
-  background-color: #777;
-  padding: 10px;
-  text-align: center;
-  color: white;
-}
-
-/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
-@media (max-width: 600px) {
-  nav, article {
-    width: 100%;
-    height: auto;
-  }
-}
-.button {
-  display: inline-block;
-  flex-direction: column;
-  align-items: center;
-  padding: 6px 14px;
-  font-family: -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
-  border-radius: 6px;
-  border: none;
-
-  color: #fff;
-  background: linear-gradient(180deg, #4B91F7 0%, #367AF6 100%);
-   background-origin: border-box;
-  box-shadow: 0px 0.5px 1.5px rgba(54, 122, 246, 0.25), inset 0px 0.8px 0px -0.25px rgba(255, 255, 255, 0.2);
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: manipulation;
-}
-.button:focus {
-  box-shadow: inset 0px 0.8px 0px -0.25px rgba(255, 255, 255, 0.2), 0px 0.5px 1.5px rgba(54, 122, 246, 0.25), 0px 0px 0px 3.5px rgba(58, 108, 217, 0.5);
-  outline: 0;
-}
-p {
-  font-size: 16px;
-  text-align: justify;
-}
-p#first {
-  max-width: 800px;
-}
-.center {
-  margin: auto;
-  max-width: 800px;
-  border: none;
-  padding: 10px;
-}
-</style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curriculum vitae of Dian Luo, Postdoctoral Research Associate at the University of Wisconsin–Madison.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>CV | Dian Luo</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html">Dian Luo</a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="Research.html">Research</a><a href="CV.html" aria-current="page">CV</a></nav>
+    </div>
+  </header>
+  <main id="main">
 
-<header>
-<button class="button" role="button" onclick="window.location.href = 'index.html';">About</button>
-<button class="button" role="button" onclick="window.location.href = 'Research.html';">Research</button>
-<button class="button" role="button" onclick="window.location.href = 'CV.html';">CV</button>
-  <h2>CV</h2>
-</header>
-
-
-<section>
-  <nav>
-    <ul>
-      <img src="Photo/Myself001.png" heigh="300px" width="200px">
-      <li>
-      <a href="https://www.linkedin.com/in/dian-luo-376650b6?trk=public_profile_browsemap"><img src="Photo/Linkedin.png" heigh="25px" width="25px"></a><a href="https://scholar.google.com/citations?user=b65Mz3AAAAAJ&hl=en&inst=7891261360344964849"><img src="Photo/Google.png" heigh="50px" width="50px"></a>
-      </li>
-    </ul>
-  </nav>
-  
-<article>
-<iframe src="Photo/CV.pdf" width="100%" height="600px" style="border:none;"></iframe>
- </article>
-
-</section>
-
-<footer>
-  <p>Dian Luo</p>
-</footer>
-
+    <header class="wrap page-intro cv-intro">
+      <h1>Curriculum vitae</h1>
+      <p class="lead">Dian Luo, PhD</p>
+      <div class="actions">
+        <a class="button primary" href="Photo/CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        <a class="button" href="Photo/CV.pdf">Open PDF <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <div class="wrap cv-preview">
+      <iframe src="Photo/CV.pdf" title="Curriculum vitae of Dian Luo"></iframe>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div><strong>Dian Luo, PhD</strong><br>University of Wisconsin–Madison</div>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:dluo33@wisc.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=b65Mz3AAAAAJ">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/dian-luo-376650b6">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

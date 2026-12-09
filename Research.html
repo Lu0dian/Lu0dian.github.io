@@ -1,297 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<title>The Personal Website of Dian Luo</title>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Style the header */
-header {
-  background-color: #666;
-  padding: 30px;
-  text-align: lef;
-  font-size: 35px;
-  color: white;
-}
-
-/* Create two columns/boxes that floats next to each other */
-nav {
-  float: left;
-  width: 30%;
-  height: auto; /* only for demonstration, should be removed */
-  background: #ccc;
-  padding: 20px;
-}
-
-/* Style the list inside the menu */
-nav ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-article {
-  float: left;
-  padding: 20px;
-  width: 70%;
-  background-color: #f1f1f1;
-  height: auto;/* only for demonstration, should be removed */
-}
-
-/* Clear floats after the columns */
-section::after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-/* Style the footer */
-footer {
-  background-color: #777;
-  padding: 10px;
-  text-align: center;
-  color: white;
-}
-
-/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
-@media (max-width: 600px) {
-  nav, article {
-    width: 100%;
-    height: auto;
-  }
-}
-.button {
-  display: inline-block;
-  flex-direction: column;
-  align-items: center;
-  padding: 6px 14px;
-  font-family: -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
-  border-radius: 6px;
-  border: none;
-
-  color: #fff;
-  background: linear-gradient(180deg, #4B91F7 0%, #367AF6 100%);
-   background-origin: border-box;
-  box-shadow: 0px 0.5px 1.5px rgba(54, 122, 246, 0.25), inset 0px 0.8px 0px -0.25px rgba(255, 255, 255, 0.2);
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: manipulation;
-}
-.button:focus {
-  box-shadow: inset 0px 0.8px 0px -0.25px rgba(255, 255, 255, 0.2), 0px 0.5px 1.5px rgba(54, 122, 246, 0.25), 0px 0px 0px 3.5px rgba(58, 108, 217, 0.5);
-  outline: 0;
-}
-.accordion {
-            background-color: #eee;
-            border: none;
-            outline: none;
-            font-size: 16px;
-        }
-          
-        .active,
-        .accordion:hover {
-            background-color: #444;
-        }
-          
-        .text {
-            background-color: #eee;
-            display: none;
-            font-size: 16px;
-        }
-        .panel {
-            padding: 0 18px;
-            background-color: white;
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.2s ease-out;
-            font-size: 16px;
-        }
-        .accordion:after {
-          content: '\02795'; /* Unicode character for "plus" sign (+) */
-          font-size: 13px;
-          color: white;
-          float: right;
-          margin-left: 5px;
-        }
-
-.active:after {
-  content: "\2796"; /* Unicode character for "minus" sign (-) */
-}
-p {
-  font-size: 16px;
-  text-align: justify;
-}
-p#first {
-  max-width: 800px;
-}
-.center {
-  margin: auto;
-  max-width: 800px;
-  border: none;
-  padding: 10px;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research on vocational rehabilitation, disability policy, inpatient rehabilitation, and Medicare.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Research | Dian Luo</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<header>
-<button class="button" role="button" onclick="window.location.href = 'index.html';">About</button>
-<button class="button" role="button" onclick="window.location.href = 'Research.html';">Research</button>
-<button class="button" role="button" onclick="window.location.href = 'CV.html';">CV</button>
-  <h2>Research</h2>
-</header>
-
-<section>
-  <nav>
-    <ul>
-      <img src="Photo/Myself001.png" heigh="300px" width="200px">
-      <li>
-      <a href="https://www.linkedin.com/in/dian-luo-376650b6?trk=public_profile_browsemap"><img src="Photo/Linkedin.png" heigh="25px" width="25px"></a><a href="https://scholar.google.com/citations?user=b65Mz3AAAAAJ&hl=en&inst=7891261360344964849"><img src="Photo/Google.png" heigh="50px" width="50px"></a>
-      </li>
-    </ul>
-  </nav>
-  
-  <article>
-    <p>I am a health policy researcher specializing in disability policy and rehabilitation research. 
-      My current research focuses on the consequences of Section 14(c) repeal for people with intellectual and developmental disabilities. 
-      I am also conducting the research on the effects of prospective payment systems on post-acute care outcomes among Medicare beneficiaries. 
-      Through the application of causal inference methods and large-scale administrative and survey datasets, 
-      my research aims to inform policies that improve employment opportunities, healthcare access, and community participation for people with disabilities.</p>
-
-    <h2>Job Market Paper</h2>
-
-    <h3><a href="Photo/JMP.pdf" style="text-decoration: none;" target="_blank">Effect of Prospective Payment System on Health Equity in Post-acute Care 
-      Among Traditional Medicare Beneficiaries in Inpatient Rehabilitation Facilities</a></h3>
-    <p style="color:black" id=first><strong>Dian Luo</strong></p>
-    <button class="accordion">Abstract</button>
-    <div class="panel">
-    <p id=first>
-    This study investigates the impact of the Medicare Prospective Payment System (PPS) on LOS and different outcomes in post-acute care (PAC) 
-    among traditional Medicare beneficiaries in Inpatient Rehabilitation Facilities (IRFs). 
-    Using an instrumental variable (IV) approach, we employ PPS-regulated expected length of stay (LOS) as an instrument to assess the causal effects of LOS on various outcomes, 
-    including functional improvements, the discharge location, and the probability of successful returning to the community. 
-    The analysis leverages data from the Inpatient Rehabilitation Facility-Patient Assessment Instrument (IRF-PAI) for 2019–2020, 
-    as well as focusing on key conditions of stroke, hip fractures, cardiac, and joint replacement issues. 
-    In general, our results show that longer LOS is significantly associated with better outcomes. 
-    Specifically, longer LOS is significantly associated with improvements in mobility and cognitive function among all conditions. 
-    LOS is also significantly associated with a higher likelihood of returning to the community after discharge, 
-    particularly for stroke, hip fracture, and cardiac patients. 
-    These findings suggest that the PPS-regulated expected LOS indeed changes actual LOS and therefore changes outcomes. 
-    These findings also highlight the effective role of PPS for optimizing PAC delivery, which can mitigate disparities and improve health equity in PAC settings.<br>
-    </p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html">Dian Luo</a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="Research.html" aria-current="page">Research</a><a href="CV.html">CV</a></nav>
     </div>
+  </header>
+  <main id="main">
 
-    <h2>Selected Publications</h2>
-
-    <h3>Publications related to Medicare and Post-acute care</h3>
-
-     <h3><a href="https://academic.oup.com/healthaffairsscholar/article/2/7/qxae089/7714278" style="text-decoration: none;">Regional variation in length of stay for stroke inpatient rehabilitation 
-      in traditional Medicare and Medicare Advantage</a><br></h3>
-    <p style="color:black" id=first> <strong>Luo, D.</strong>, Ouayogodé, M. H., Mullahy, J., & Cao, Y. (2024). 
-      Regional variation in length of stay for stroke inpatient rehabilitation in traditional Medicare and Medicare Advantage. Health Aff Sch, 2(7), qxae089. https://doi.org/10.1093/haschl/qxae089</p>
-    <button class="accordion">Abstract</button>
-    <div class="panel">
-    <p id=first>
-    <strong>Abstract</strong><br>
-    Regional variation in health care use threatens efficient and equitable resource allocation. 
-    Within the Medicare program, variation in care delivery may differ between centrally administered traditional Medicare (TM) 
-    and privately managed Medicare Advantage (MA) plans, which rely on different strategies to control care utilization. 
-    As MA enrollment grows, it is particularly important for program design and long-term health care equity to understand regional variation between TM and MA plans. 
-    This study examined regional variation in length of stay (LOS) for stroke inpatient rehabilitation between TM and MA plans in 2019 and how that changed in 2020, 
-    the first year of the COVID-19 pandemic. Results showed that MA plans had larger across-region variations than TM (SD = 0.26 vs 0.24 days; 11% relative difference). 
-    In 2020, across-region variation for MA further increased, 
-    but the trend for TM stayed relatively stable. 
-    Market competition among all inpatient rehabilitation facilities (IRFs) within a region was associated with a moderate increase in within-region variation of LOS (elasticity = 0.46). 
-    Policies reducing administrative variation across MA plans or increasing regional market competition among IRFs can mitigate regional variation in health care use.</p>
+    <header class="wrap page-intro">
+      <h1>Research</h1>
+      <p class="lead">How do public programs shape the rehabilitation services people receive and the outcomes that follow?</p>
+      <nav class="actions jump-links" aria-label="Research sections">
+        <a href="#vocational">Vocational rehabilitation</a>
+        <a href="#post-acute">Post-acute care</a>
+        <a href="#other">Other publications</a>
+        <a href="#conferences">Conferences</a>
+      </nav>
+    </header>
+    <div class="wrap">
+      <section class="section split" id="vocational">
+        <div>
+          <h2>Vocational rehabilitation and disability policy</h2>
+          <p>My current projects examine how changes to subminimum wage policy, vocational rehabilitation funding, and public benefits relate to employment for people with intellectual and developmental disabilities.</p>
+        </div>
+        <ul class="papers">
+          <li><h3>The Association Between Section 14(c) Repeal and Employment Outcomes Among People With Intellectual and Developmental Disabilities</h3><p>With Timothy Tansey · Under review</p></li>
+          <li><h3>The Role of Vocational Rehabilitation Funding and Social Benefits in Employment Outcomes Following Section 14(c) Repeal</h3><p>With Timothy Tansey · Under review</p></li>
+          <li><h3>Post-exit employment outcomes among vocational rehabilitation participants with intellectual and developmental disabilities</h3><p>With Iwanaga, Wu, Kaya, Chan, and Tansey · In preparation</p></li>
+        </ul>
+      </section>
+      <section class="section split" id="post-acute">
+        <div>
+          <h2>Post-acute care and Medicare policy</h2>
+          <p>This line of work grew out of my doctoral research on equity in inpatient rehabilitation. It examines payment policy, length of stay, and differences in care between Traditional Medicare and Medicare Advantage.</p>
+          <a href="Photo/JMP.pdf">Read the job market paper <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="papers">
+          <li><h3><a href="https://doi.org/10.1016/j.jamda.2026.106310">The Association Between Prospective Payment System and Post-Acute Care Outcomes Among Traditional Medicare Beneficiaries in Inpatient Rehabilitation Facilities <span aria-hidden="true">↗</span></a></h3><p>Luo, Cao, Ouayogodé, Kuo, Mullahy, and Burns · Journal of the American Medical Directors Association · 2026</p></li>
+          <li><h3><a href="https://doi.org/10.1093/haschl/qxaf195">Length of stay of post-acute care: determinants and differences between traditional Medicare and Medicare Advantage <span aria-hidden="true">↗</span></a></h3><p>Luo, Cao, Ouayogodé, Kuo, Mullahy, and Burns · Health Affairs Scholar · 2025</p></li>
+          <li><h3><a href="https://doi.org/10.1093/haschl/qxae089">Regional variation in length of stay for stroke inpatient rehabilitation in traditional Medicare and Medicare Advantage <span aria-hidden="true">↗</span></a></h3><p>Luo, Ouayogodé, Mullahy, and Cao · Health Affairs Scholar · 2024</p></li>
+          <li><h3><a href="https://doi.org/10.1016/j.jamda.2023.03.030">Post-Acute Care in Inpatient Rehabilitation Facilities Between Traditional Medicare and Medicare Advantage Plans Before and During the COVID-19 Pandemic <span aria-hidden="true">↗</span></a></h3><p>Cao and Luo · Journal of the American Medical Directors Association · 2023</p></li>
+          <li><h3><a href="https://doi.org/10.1136/bmjopen-2022-061375">Regional variation in healthcare usage for Medicare beneficiaries: A cross-sectional study based on the Health and Retirement Study <span aria-hidden="true">↗</span></a></h3><p>Luo · BMJ Open · 2022</p></li>
+        </ul>
+      </section>
+      <section class="section split" id="other">
+        <h2>Other publications</h2>
+        <ul class="papers">
+          <li><h3><a href="https://doi.org/10.1186/s12889-025-24748-z">Where we work correlates with whether we receive cardiorespiratory preventive care services: Health and Retirement Study 2003–2018 <span aria-hidden="true">↗</span></a></h3><p>Kuo, Luo, Brown, Hruska, and Wang · BMC Public Health · 2025</p></li>
+          <li><h3><a href="https://doi.org/10.1186/s41043-024-00596-2">Great leap forward famine exposure and urban-rural migration convolute the modern prevalence of diabetes in China <span aria-hidden="true">↗</span></a></h3><p>Luo and Kuo · Journal of Health, Population and Nutrition · 2024</p></li>
+          <li><h3><a href="https://doi.org/10.1016/j.lana.2023.100489">Implicit and explicit racial prejudice among medical professionals: updated estimates from a population-based study <span aria-hidden="true">↗</span></a></h3><p>Green, Vu, Swan, Luo, Hickman, Plaisime, and Hagiwara · The Lancet Regional Health – Americas · 2023</p></li>
+          <li><h3><a href="https://doi.org/10.1186/s12889-021-11573-3">Urban-rural differences in healthcare utilization among beneficiaries in China&#x27;s new cooperative medical scheme <span aria-hidden="true">↗</span></a></h3><p>Luo, Deng, and Becker · BMC Public Health · 2021</p></li>
+          <li><h3><a href="https://doi.org/10.1007/s10389-020-01208-z">Research on the economic risk of diseases in middle-aged and elderly patients with diabetes—evidence from China <span aria-hidden="true">↗</span></a></h3><p>Leng, Luo, Liu, Ma, and Deng · Journal of Public Health · 2021</p></li>
+        </ul>
+      </section>
+      <section class="section split" id="conferences">
+        <h2>Conference activity</h2>
+        <div class="conference-groups">
+          <section>
+            <h3>Podium presentations</h3>
+            <ul class="papers">
+              <li>
+                <h4>The Role of Vocational Rehabilitation Funding and Social Benefits in Employment Outcomes Following Section 14(c) Repeal</h4>
+                <p>Association of University Centers on Disabilities Conference · Washington, DC · November 2026</p>
+              </li>
+              <li>
+                <h4>The Effect of Repealing Section 14(c) on Employment Outcomes Among People With Intellectual and Developmental Disabilities</h4>
+                <p>AcademyHealth Annual Research Meeting · Seattle, WA · May 2026</p>
+                <p>National Association of Rehabilitation Research and Training Centers Conference and Business Meeting · Alexandria, VA · April 2026</p>
+              </li>
+            </ul>
+          </section>
+          <section>
+            <h3>Panel organization and discussion</h3>
+            <ul class="papers">
+              <li>
+                <h4>Maternal Health Equity in Medicaid: Coverage, Incentives, and Outcomes</h4>
+                <p>Panel organizer and discussant · AcademyHealth Annual Research Meeting · Seattle, WA · June 2026</p>
+              </li>
+            </ul>
+          </section>
+          <section>
+            <h3>Poster presentations</h3>
+            <ul class="papers">
+              <li>
+                <h4>Adaptation of the AHA Heart Health Promotion Model for Black Americans in Communities With High Hypertension Morbidity and Mortality</h4>
+                <p>American Heart Association Hypertension Scientific Sessions · Baltimore, MD · October 2025</p>
+              </li>
+              <li>
+                <h4>Where We Work Correlates With Whether We Receive Cardiorespiratory Preventive Care Services</h4>
+                <p>American Heart Association Scientific Sessions · Chicago, IL · November 2024</p>
+              </li>
+              <li>
+                <h4>Regional Variation in Length of Stay for Inpatient Stroke Rehabilitation Before and During the COVID-19 Pandemic</h4>
+                <p>AcademyHealth Annual Research Meeting · Seattle, WA · June 2023</p>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </section>
     </div>
-
-    <h3><a href="https://www.sciencedirect.com/science/article/pii/S1525861023003225" style="text-decoration: none;">Post-Acute Care in Inpatient Rehabilitation Facilities Between Traditional Medicare 
-      and Medicare Advantage Plans Before and During the COVID-19 Pandemic</a><br></h3>
-    <p style="color:black" id=first> Cao, Y. J., & <strong>Luo, D.</strong> (2023). Post-Acute Care in Inpatient Rehabilitation Facilities Between Traditional Medicare and Medicare Advantage Plans Before 
-      and During the COVID-19 Pandemic. J Am Med Dir Assoc, 24(6), 868-875 e865. https://doi.org/10.1016/j.jamda.2023.03.030</p>
-    <button class="accordion">Abstract</button>
-    <div class="panel">
-    <p id=first>
-    <strong>Abstract</strong><br>
-    <strong>Objectives</strong> Compare post-acute care (PAC) utilization and outcomes in inpatient rehabilitation facilities (IRF) between beneficiaries covered by Traditional Medicare (TM) and Medicare Advantage (MA) plans during the COVID-19 pandemic relative to the previous year.<br>
-    <strong>Design</strong> This multiyear cross-sectional study used Inpatient Rehabilitation Facility–Patient Assessment Instrument (IRF-PAI) data to assess PAC delivery from January 2019 to December 2020.<br>
-    <strong>Setting and Participants</strong> Inpatient rehabilitation for stroke, hip fracture, joint replacement, and cardiac and pulmonary conditions among Medicare beneficiaries 65 years or older.<br> 
-    <strong>Methods</strong> Patient-level multivariate regression models with difference-in-differences approach were used to compare TM and MA plans in length of stay (LOS), payment per episode, functional improvements, and discharge locations.<br>
-    <strong>Results</strong> A total of 271,188 patients were analyzed [women (57.1%), mean (SD) age 77.8 (0.06) years], among whom 138,277 were admitted for stroke, 68,488 hip fracture, 19,020 joint replacement, and 35,334 cardiac and 10,069 pulmonary conditions. Before the pandemic, MA beneficiaries had longer LOS (+0.22 days; 95% CI: 0.15–0.29), lower payment per episode (−$361.05; 95% CI: −573.38 to −148.72), more discharges to home with a home health agency (HHA) (48.9% vs 46.6%), and less to a skilled nursing facility (SNF) (15.7% vs 20.2%) than TM beneficiaries. During the pandemic, both plan types had shorter LOS (−0.68 day; 95% CI: 0.54–0.84), higher payment (+$798; 95% CI: 558–1036), increased discharges to home with an HHA (52.8% vs 46.6%), and decreased discharges to an SNF (14.5% vs 20.2%) than before. Differences between TM and MA beneficiaries in these outcomes became smaller and less significant. All results were adjusted for beneficiary and facility characteristics.<br>
-    <strong>Conclusions and Implications</strong> Although the COVID-19 pandemic affected PAC delivery in IRF in the same directions for both TM and MA plans, the timing, time duration, and magnitude of the impacts were different across measures and admission conditions. Differences between the 2 plan types shrank and performance across all dimensions became more comparable over time.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div><strong>Dian Luo, PhD</strong><br>University of Wisconsin–Madison</div>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:dluo33@wisc.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=b65Mz3AAAAAJ">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/dian-luo-376650b6">LinkedIn</a>
+      </nav>
     </div>
-
-    <h3><a href="https://bmjopen.bmj.com/content/bmjopen/12/8/e061375.full.pdf" style="text-decoration: none;">Regional variation in healthcare usage for Medicare beneficiaries: a cross-sectional study based on the health and retirement study</a><br></h3>
-    <p style="color:black" id=first><strong>Luo D.</strong> Regional variation in healthcare usage for Medicare beneficiaries: a cross-sectional study based on the health and retirement study. BMJ Open 2022;12:e061375. doi: 10.1136/bmjopen-2022-061375</p>
-    <button class="accordion">Abstract</button>
-    <div class="panel">
-    <p id=first>
-    <strong>Abstract</strong><br>
-    <strong>Objectives</strong> To investigate whether regional variation changes with different beneficiary health insurance coverage types.Design A cross-sectional study of the Health and Retirement Study (HRS) in 2018 was used.<br>
-    <strong>Setting</strong> Medicare beneficiaries only covered by Medicare (group 1) are compared with those covered by Medicare and other health insurance (group 2). Outcomes included healthcare usage measures: (1) whether beneficiaries have a hospital stay and (2) the number for those with at least one stay; (3) whether beneficiaries have a doctor’s visit and (4) the number for those with at least one visit. We compared healthcare usage in both groups across the five regions: (1) New England and Mid-Atlantic; (2) East North Central and West North Central; (3) South Atlantic; (4) East South Central and West South Central; (5) Mountain and Pacific. We used logistic regression for binary outcomes and negative binomial regression for count outcomes in each group.<br>
-    Participants We identified 8749 Medicare beneficiaries, of which 4098 in group 1 and 4651 in group 2.<br>
-    <strong>Results</strong> Residents in all non-reference regions had a significantly lower probability of seeking a doctor’s visit in group 1 (OR with 95% CI 0.606 (0.374 to 0.982), 0.619 (0.392 to 0.977), 0.472 (0.299 to 0.746) and 0.618 (0.386 to 0.990) in the order of above regions, respectively), which is not significant in group 2. Residents in most non-reference regions (except South Atlantic) had a significantly fewer number of seeking a hospital stay in group 2 (incident rate ratio (IRR) with 95% CI 0.797 (0.691 to 0.919), 0.740 (0.643 to 0.865), 0.726 (0.613 to 0.859) in the order of above regions, respectively), which is not significant in group 1.<br>
-    <strong>Conclusion</strong> Regional variation in the likelihood of having a doctor’s visit was reduced in Medicare beneficiaries covered by supplemental health insurance. Regional variation in hospital stays was accentuated among Medicare beneficiaries covered by supplemental health insurance.</p>
-    </div>
-
-    <h3>Other Publications</h3>
-
-    <h3><a href="https://www.sciencedirect.com/science/article/pii/S2667193X23000637?via%3Dihub" style="text-decoration: none;">Implicit and explicit racial prejudice among medical professionals: updated estimates 
-      from a population-based study</a><br></h3>
-    <p style="color:black" id=first>Green, T.L., Vu, H., Swan, L.E.T., <strong>Luo, D.</strong>, Hickman, E., Plaisime, M., Hagiwara, N., 2023. Implicit and explicit racial prejudice 
-      among medical professionals: updated estimates from a population-based study. The Lancet Regional Health - Americas 21, 100489.. https://doi.org/10.1016/j.lana.2023.100489</p>
-    <button class="accordion">Abstract</button>
-    <div class="panel">
-    <p id=first>
-    <strong>Summary</strong><br>
-    <strong>Background</strong> Prior research provides evidence of implicit and explicit anti-Black prejudice among US physicians. However, we know little about whether racialized prejudice varies among physicians and non-physician healthcare workers relative to the general population.<br>
-    <strong>Methods</strong> Using ordinary least squares models and data from Harvard's Project Implicit (2007–2019), we assessed the associations between self-reported occupational status (physician, non-physician healthcare worker) and implicit (N = 1,500,268) and explicit prejudice (N = 1,429,677) toward Black, Arab-Muslim, Asian, and Native American populations, net of demographic characteristics. We used STATA 17 for all statistical analyses.<br>
-    <strong>Findings</strong> Physicians and non-physician healthcare workers exhibited more implicit and explicit anti-Black and anti-Arab-Muslim prejudice than the general population. After controlling for demographics, these differences became non-significant for physicians but remained for non-physician healthcare workers (β = 0.027 and 0.030, p < 0.01). Demographic controls largely explained anti-Asian prejudice among both groups, and physicians and non-physician healthcare workers exhibited comparatively lower (β = −0.124, p < 0.01) and similar levels of anti-Native implicit prejudice, respectively. Finally, white non-physician healthcare workers exhibited the highest levels of anti-Black prejudice.<br>
-    <strong>Interpretation</strong> Demographic characteristics explained racialized prejudice among physicians, but not fully among non-physician healthcare workers. More research is needed to understand the causes and consequences of elevated levels of prejudice among non-physician healthcare workers. By acknowledging implicit and explicit prejudice as important reflections of systemic racism, this study highlights the need to understand the role of healthcare providers and systems in generating health disparities.</p>
-    </div>
-
-    <h3><a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-021-11573-3" style="text-decoration: none;">Urban-rural differences in healthcare utilization among beneficiaries in China’s new cooperative medical scheme</a><br></h3>
-    <p style="color:black" id=first><strong>Luo, D.</strong>, Deng, J. & Becker, E.R. Urban-rural differences in healthcare utilization among beneficiaries in China’s new cooperative medical scheme. BMC Public Health 21, 1519 (2021). https://doi.org/10.1186/s12889-021-11573-3</p>
-    <button class="accordion">Abstract</button>
-    <div class="panel">
-    <p id=first>
-    <strong>Abstract</strong><br>
-    <strong>Background</strong> The New Cooperative Medical Scheme (NCMS) is a voluntary social health insurance program launched in 2002 for rural Chinese residents where 80% of people were without health insurance of any kind. Over time, several concerns about this program have been raised related to healthcare utilization disparities for NCMS participants in urban versus rural regions. Our study uses 2015 national survey data to evaluate the extent of these urban and rural disparities among NCMS beneficiaries.<br>
-    <strong>Methods</strong> Data for our study are based on the Chinese Health and Retirement Longitudinal Study (CHARLS) for 2015. Our 12,190-patient sample are urban and rural patients insured by NCMS. We use logistic regression analyses to compare the extent of disparities for urban and rural residence of NCMS beneficiaries in (1) whether individuals received any inpatient or outpatient care during 2015 and (2) for those individuals that did receive care, the extent of the variation in the number of inpatient and outpatient visits among each group.<br>
-    <strong>Results</strong> Our regression results reveal that for urban and rural NCMS patients in 2015, there were no significant differences in inpatient or outpatient utilization for either of the dependent variables – 1) whether or not the patient had a visit during the last year, or 2) for those that had a visit, the number of visits they had. Patient characteristics: age, sex, employment, health status, chronic conditions, and per capita annual expenditures – all had significant impacts on whether or not there was an inpatient or outpatient visit but less influence on the number of inpatient or outpatient visits.<br>
-    <strong>Conclusions</strong> For both access to inpatient and outpatient facilities and the level of utilization of these facilities, our results reveal that both urban and rural NCMS patients have similar levels of resource utilization. These results from 2015 indicate that utilization angst about urban and rural disparities in NCMS patients do not appear to be a significant concern.<br></p>
-    </p>
-    </div>
-  </article>
-
-</section>
-
-<footer>
-  <p>Dian Luo</p>
-</footer>
-
+  </footer>
 </body>
 </html>
-<script>
-var acc = document.getElementsByClassName("accordion");
-var i;
-
-for (i = 0; i < acc.length; i++) {
-  acc[i].addEventListener("click", function() {
-    this.classList.toggle("active");
-    var panel = this.nextElementSibling;
-    if (panel.style.maxHeight) {
-      panel.style.maxHeight = null;
-    } else {
-      panel.style.maxHeight = panel.scrollHeight + "px";
-    }
-  });
-}
-</script>

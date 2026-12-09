@@ -1,153 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<title>The Personal Website of Dian Luo</title>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-/* Style the header */
-header {
-  background-color: #666;
-  padding: 30px;
-  text-align: lef;
-  font-size: 35px;
-  color: white;
-}
-
-/* Create two columns/boxes that floats next to each other */
-nav {
-  float: left;
-  width: 30%;
-  height: auto; /* only for demonstration, should be removed */
-  background: #ccc;
-  padding: 20px;
-}
-
-/* Style the list inside the menu */
-nav ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-article {
-  float: left;
-  padding: 20px;
-  width: 70%;
-  background-color: #f1f1f1;
-  height: auto;/* only for demonstration, should be removed */
-}
-
-/* Clear floats after the columns */
-section::after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-/* Style the footer */
-footer {
-  background-color: #777;
-  padding: 10px;
-  text-align: center;
-  color: white;
-}
-
-/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
-@media (max-width: 600px) {
-  nav, article {
-    width: 100%;
-    height: auto;
-  }
-}
-.button {
-  display: inline-block;
-  flex-direction: column;
-  align-items: center;
-  padding: 6px 14px;
-  font-family: -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
-  border-radius: 6px;
-  border: none;
-
-  color: #fff;
-  background: linear-gradient(180deg, #4B91F7 0%, #367AF6 100%);
-   background-origin: border-box;
-  box-shadow: 0px 0.5px 1.5px rgba(54, 122, 246, 0.25), inset 0px 0.8px 0px -0.25px rgba(255, 255, 255, 0.2);
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: manipulation;
-}
-.button:focus {
-  box-shadow: inset 0px 0.8px 0px -0.25px rgba(255, 255, 255, 0.2), 0px 0.5px 1.5px rgba(54, 122, 246, 0.25), 0px 0px 0px 3.5px rgba(58, 108, 217, 0.5);
-  outline: 0;
-}
-p {
-  font-size: 16px;
-  text-align: justify;
-}
-p#first {
-  max-width: 800px;
-}
-.center {
-  margin: auto;
-  max-width: 800px;
-  border: none;
-  padding: 10px;
-}
-</style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dian Luo studies rehabilitation, disability employment policy, and post-acute care.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Dian Luo | Rehabilitation and Policy Research</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="wordmark" href="index.html">Dian Luo</a>
+      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="Research.html">Research</a><a href="CV.html">CV</a></nav>
+    </div>
+  </header>
+  <main id="main">
 
-<header>
-<button class="button" role="button" onclick="window.location.href = 'index.html';">About</button>
-<button class="button" role="button" onclick="window.location.href = 'Research.html';">Research</button>
-<button class="button" role="button" onclick="window.location.href = 'CV.html';">CV</button>
-  <h2>About</h2>
-</header>
-
-
-<section>
-  <nav>
-    <ul>
-      <img src="Photo/Myself001.png" heigh="300px" width="200px">
-      <li>
-      <a href="https://www.linkedin.com/in/dian-luo-376650b6?trk=public_profile_browsemap"><img src="Photo/Linkedin.png" heigh="25px" width="25px"></a><a href="https://scholar.google.com/citations?user=b65Mz3AAAAAJ&hl=en&inst=7891261360344964849"><img src="Photo/Google.png" heigh="50px" width="50px"></a>
-      </li>
-    </ul>
-  </nav>
-  
-<article>
-  <p style="color:black" id=first>I am current a postdoctoral associate of the <a href="https://wcer.wisc.edu/" style="text-decoration: none;">Wisconsin Center for Education Research</a> at University-Wisconisn Madison. 
-    My recent work evaluates the impact of Section 14(c) subminimum wage repeal on employment outcomes among individuals with intellectual and developmental disabilities 
-    under the supervise of <a href="https://rpse.education.wisc.edu/fac-staff/tansey-timothy/" style="text-decoration: none;">Dr.Timothy Tansey</a> 
-    and <a href="https://rpse.education.wisc.edu/fac-staff/bishop-malachy/" style="text-decoration: none;">Dr.Malachy Bishop</a></p>
-  <p style="color:black" id=first>I graduated with a PHD degree of Population Health with a minor in statistics from 
-    the <a href="https://pophealth.wisc.edu/" style="text-decoration: none;">Department of Population Health Sciences</a> at University-Wisconisn Madison.</p>
-  <p style="color:black" id=first>My previous reseach focused on measuring the health equity on post-acute care in inpatient rehabilitation facilities and comparing the different between Traditional Medicare and Medicare Advantage, which 
-    was under the supervise of <a href="https://pophealth.wisc.edu/staff/cao-jessica-ying/" style="text-decoration: none;">Dr.Ying (Jessica) Cao</a>. 
-  <p style="color:black" id=first>I am interested in research on disability policy and rehabilitation research. 
-    My research prmarily aims to inform policies that improve employment opportunities, healthcare access, and community participation for people with disabilities.</p>
-  <h2>Education</h2>
-  <p style="color:black" id=first>BA Economics, Southwest University, Chongqing, China, 2014-2018</p><p style="color:black" id=first>MPH Health Policy, Emory University, Atlanta, GA, USA, 2018-2020</p>
-  <p style="color:black" id=first>Ph.D Population Health Science, Unviersity of Wisconsin-Madison, Madison, WI, USA, 2020-Current</p>
-
- </article>
-
-</section>
-
-<footer>
-  <p>Dian Luo</p>
-</footer>
-
+    <section class="wrap hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow">Rehabilitation &amp; public policy</p>
+        <h1 id="name">Dian Luo<span>, PhD</span></h1>
+        <p class="lead">I study how public policy shapes rehabilitation services and outcomes.</p>
+        <p>My current work examines how disability employment policy, vocational rehabilitation, and public benefits shape employment opportunities for people with intellectual and developmental disabilities. I also study how Medicare payment and coverage shape care and outcomes in inpatient rehabilitation.</p>
+        <div class="actions">
+          <a class="button primary" href="Research.html">Explore my research <span aria-hidden="true">↗</span></a>
+          <a class="button" href="Photo/CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="Photo/Myself001.png" alt="Portrait of Dian Luo" fetchpriority="high">
+        <figcaption>Postdoctoral Research Associate<br><strong>University of Wisconsin–Madison</strong></figcaption>
+      </figure>
+    </section>
+    <section class="research-band" aria-labelledby="research-areas">
+      <div class="wrap section">
+        <h2 id="research-areas">Research areas</h2>
+        <div class="research-grid">
+          <article class="feature">
+            <h3><a href="Research.html#vocational">Vocational rehabilitation and disability policy <span aria-hidden="true">↗</span></a></h3>
+            <p>How do changes in disability employment policy, vocational rehabilitation funding, and public benefits relate to employment outcomes?</p>
+          </article>
+          <article class="feature">
+            <h3><a href="Research.html#post-acute">Post-acute care and Medicare policy <span aria-hidden="true">↗</span></a></h3>
+            <p>How do Medicare payment and coverage relate to the care patients receive in inpatient rehabilitation and what happens afterward?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section split" aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="education">
+        <li><strong>PhD, Population Health</strong><span>University of Wisconsin–Madison · 2025</span></li>
+        <li><strong>MPH, Health Policy and Management</strong><span>Emory University · 2020</span></li>
+        <li><strong>BA, Economics</strong><span>Southwest University · 2018</span></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div><strong>Dian Luo, PhD</strong><br>University of Wisconsin–Madison</div>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:dluo33@wisc.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=b65Mz3AAAAAJ">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/dian-luo-376650b6">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
-
-
