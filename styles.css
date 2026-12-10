@@ -51,8 +51,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.65rem; }
 .feature { background: var(--paper); border: 1px solid var(--rule); padding: clamp(1.15rem, 3vw, 2rem); }
 .feature p, .split h2 + p { margin-top: .75rem; }
-.feature h3 a, .papers h3 a, .papers h4 a { text-decoration: none; }
-.feature h3 a:hover, .papers h3 a:hover, .papers h4 a:hover { text-decoration: underline; }
+.feature h3 a, .papers h3 a { text-decoration: none; }
+.feature h3 a:hover, .papers h3 a:hover { text-decoration: underline; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: start; gap: clamp(1.5rem, 5vw, 4.5rem); }
 .split > div > a { display: inline-block; margin-top: .75rem; }
 .split + .split { border-top: 1px solid var(--rule); }
