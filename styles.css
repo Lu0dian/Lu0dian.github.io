@@ -34,6 +34,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .83fr); gap: clamp(2rem, 8vw, 7rem); align-items: center; padding-block: clamp(3rem, 8vw, 7rem); }
 .hero-copy > * + *, .page-intro > * + * { margin-top: 1.15rem; }
 .hero-copy > p:not(.lead) { max-width: 55ch; }
+.hero-copy p a { text-decoration: none; font-weight: 600; }
 .eyebrow { text-transform: uppercase; letter-spacing: .15em; font-size: .73rem; font-weight: 700; color: var(--accent); }
 .lead { max-width: 36ch; font: clamp(1.5rem, 3vw, 2.3rem)/1.2 var(--serif); color: var(--ink); }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; }
